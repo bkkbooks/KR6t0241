@@ -36,9 +36,9 @@ assets:
   - {seq: 7, role: markers, filename: assets/KR6t0241_007.markers.yaml, hash: 'sha256:c54ee5dea3df3bd26914cf330591aac2a0bd0cc5ddefee453244d6c0c3a97ff9'}
   - {seq: 8, role: markers, filename: assets/KR6t0241_008.markers.yaml, hash: 'sha256:76880ccd05153ee4280f88a490620c6288bed7cc11b0c00edf80e3e564eebab1'}
   - {seq: 9, role: markers, filename: assets/KR6t0241_009.markers.yaml, hash: 'sha256:c2e93c71c1e4fc3960a744fe1c21a9f2525d19b707c37fc8539e9d8d81d46389'}
-  - {seq: 10, role: markers, filename: assets/KR6t0241_010.markers.yaml, hash: 'sha256:2089b6c7db9e6baaae872c31162b80d7e9b88605613e1f2d088323e6c30798d1'}
+  - {seq: 10, role: markers, filename: assets/KR6t0241_010.markers.yaml, hash: 'sha256:db49225770ab3e296e9650aace50c5b2af917b946aa6901b39bf28bbe9f1020a'}
   - {seq: 11, role: markers, filename: assets/KR6t0241_011.markers.yaml, hash: 'sha256:7f7e3f1ffbb4dc6138510c6bd090170919fb4c9c168b855101f45e6f6abdca0b'}
-  - {seq: 12, role: markers, filename: assets/KR6t0241_012.markers.yaml, hash: 'sha256:6f451a38f4bf60d8ba2aa234dada2c9e8b5a7d843daf78e7ab1ba4de4848f486'}
+  - {seq: 12, role: markers, filename: assets/KR6t0241_012.markers.yaml, hash: 'sha256:42813d83eb220fe65f894592443185ee2490c514c35aae85fb5b5686e511737f'}
   - {seq: 13, role: markers, filename: assets/KR6t0241_013.markers.yaml, hash: 'sha256:437d9cf04145601d38330b3e0beb7c11ac191406bdfc6be0b81c8297a2849ca3'}
   - {seq: 14, role: markers, filename: assets/KR6t0241_014.markers.yaml, hash: 'sha256:af3cd6fb205db269c70f63ee9c8298263d6fece780380e0d7f7b10b8ce32a93d'}
   - {seq: 15, role: markers, filename: assets/KR6t0241_015.markers.yaml, hash: 'sha256:511ef9dabe51b9595d77e5ee017a9c40977352cb4989b665afddb164e1e7e13f'}
@@ -283,7 +283,7 @@ metadata:
     path: data/tls/KR6t0241.xml
   edition:
     short: bkk
-hash: sha256:49d896002b5b40fec24073d5a24de3ae63aacc27cf8ad777ff81b855726158da
+hash: sha256:2d06883cba481e33024a9b316af78367f1cdb06edba722c1be33c481c089beaa
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
